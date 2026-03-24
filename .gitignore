@@ -45,3 +45,4 @@ tmp-*.vbs
 __pycache__/
 *.pyc
 .m2 
+traffic-frontend/.vite/

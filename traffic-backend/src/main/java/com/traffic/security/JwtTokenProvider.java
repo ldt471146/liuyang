@@ -19,13 +19,13 @@ import java.util.UUID;
 @Component
 public class JwtTokenProvider {
 
-    @Value("${security.jwt.secret}")
+    @Value("${security.jwt.secret:dHJhZmZpYy1kaXNwYXRjaC1qd3Qtc2VjcmV0LXRyYWZmaWMtYmFzZTY0LTEyMzQ1Ng==}")
     private String secret;
 
-    @Value("${security.jwt.expire-hours}")
+    @Value("${security.jwt.expire-hours:12}")
     private long expireHours;
 
-    @Value("${security.jwt.issuer}")
+    @Value("${security.jwt.issuer:traffic-backend}")
     private String issuer;
 
     public String createToken(SecurityUser user) {
