@@ -1,0 +1,32 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:traffic_dispatch;MODE=MySQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:sql/schema.sql
+      encoding: UTF-8
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+
+security:
+  jwt:
+    secret: dHJhZmZpYy1kaXNwYXRjaC1qd3Qtc2VjcmV0LXRyYWZmaWMtYmFzZTY0LTEyMzQ1Ng==
+    expire-hours: 12
+    issuer: traffic-backend-test
+
+traffic:
+  websocket:
+    dashboard-topic: /topic/dashboard
+    alert-topic: /topic/alerts
+  algorithm:
+    saturation-flow: 1800

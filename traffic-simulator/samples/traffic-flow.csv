@@ -1,0 +1,5 @@
+intersection_id,direction,volume,speed,occupancy
+1,NORTH,128,31.5,42
+2,EAST,156,27.8,51
+3,SOUTH,173,24.6,66
+1,WEST,118,33.2,39
